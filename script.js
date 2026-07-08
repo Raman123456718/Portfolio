@@ -126,7 +126,7 @@ const canvas = document.getElementById('particle-canvas');
 const ctx = canvas.getContext('2d');
 
 let particlesArray = [];
-const numberOfParticles = 40;
+let numberOfParticles = window.innerWidth < 768 ? 20 : 45;
 
 // Set canvas dimensions
 function resizeCanvas() {

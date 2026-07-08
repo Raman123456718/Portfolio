@@ -1081,12 +1081,126 @@
                 text-align: center;
             }
         }
-        @media (max-width: 480px) {
-            .hero-title { font-size: 38px; }
-            .hero-actions { flex-direction: column; width: 100%; }
-            .hero-actions .btn { width: 100%; }
-            .section-title { font-size: 28px; }
-            .skills-grid { grid-template-columns: 1fr; }
+        @media (max-width: 576px) {
+            :root {
+                --glass-blur: blur(8px);
+            }
+            .container {
+                padding: 0 16px;
+            }
+            .section {
+                padding: 60px 0;
+            }
+            .section-header {
+                margin-bottom: 40px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            /* Hero adjustments */
+            .hero-section {
+                padding-top: 90px;
+                min-height: auto;
+                height: auto;
+                padding-bottom: 40px;
+            }
+            .hero-title {
+                font-size: 36px;
+            }
+            .hero-subtitle {
+                font-size: 20px;
+                margin-bottom: 16px;
+            }
+            .hero-description {
+                font-size: 15px;
+                margin-bottom: 24px;
+            }
+            .hero-actions {
+                flex-direction: column;
+                gap: 12px;
+                width: 100%;
+            }
+            .hero-actions .btn {
+                width: 100%;
+                padding: 14px 20px;
+            }
+            .visual-blob-wrapper {
+                width: 200px;
+                height: 200px;
+                margin: 0 auto;
+            }
+            .floating-tech-icon {
+                width: 42px;
+                height: 42px;
+                font-size: 18px;
+            }
+            .scroll-indicator {
+                display: none;
+            }
+            
+            /* About / Timeline */
+            .about-grid {
+                gap: 30px;
+            }
+            .timeline {
+                padding-left: 15px;
+            }
+            .timeline-marker {
+                left: -23px;
+                top: 20px;
+            }
+            .timeline-content {
+                padding: 16px;
+            }
+            
+            /* Skills layout */
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .skill-category {
+                padding: 20px;
+            }
+            
+            /* Projects layout */
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .project-info {
+                padding: 20px;
+            }
+            .project-name {
+                font-size: 20px;
+            }
+            .project-filters {
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: center;
+                margin-bottom: 30px;
+            }
+            .filter-btn {
+                padding: 8px 16px;
+                font-size: 13px;
+                flex-grow: 1;
+                text-align: center;
+            }
+            
+            /* Contact layout */
+            .contact-form-wrapper {
+                padding: 24px 16px;
+            }
+            .contact-info-card {
+                padding: 16px;
+                gap: 12px;
+            }
+            
+            /* Certificate Modal mobile */
+            .modal-content-wrapper {
+                width: 95%;
+                height: 80vh;
+                padding: 40px 10px 10px;
+            }
         }
         
         /* Certificate Modal styles */
